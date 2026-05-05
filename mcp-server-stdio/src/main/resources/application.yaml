@@ -1,0 +1,15 @@
+spring:
+  application:
+    name: mcp-server-stdio # 应用名称
+  main:
+    web-application-type: none           # 不启动Web容器，
+    banner-mode: off     # 关闭 Spring Boot 启动横幅（让日志更干净）
+  ai:
+    mcp:
+      server:
+        name: tdsay-student-mcp          # MCP 服务器的逻辑名称，客户端会看到这个名字
+        version: 1.0.0                   # 服务器版本，便于管理和兼容性
+
+logging:
+  level:
+    root: OFF # 关闭日志输出

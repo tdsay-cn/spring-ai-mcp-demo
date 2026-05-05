@@ -1,0 +1,15 @@
+spring:
+  application:
+    name: mcp-client
+  ai:
+    mcp:
+      client:
+        stdio: # stdio模式相关参数
+          servers-configuration: classpath:mcp-servers.json # 配置参数
+        streamable-http: # streamable-http 式相关参数
+          connections:
+            server1:
+              url: http://localhost:8080 # mcp server 地址
+#            server2: 可以配置多个mcp服务
+#              url: http://otherserver:8081
+#              endpoint: /custom-sse
